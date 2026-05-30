@@ -1,0 +1,19 @@
+{
+  "name": "bot-doi-no",
+  "version": "1.0.0",
+  "description": "Discord bot nhac nho cac khoan no bang slash commands.",
+  "type": "module",
+  "main": "src/bot.js",
+  "scripts": {
+    "start": "node src/bot.js",
+    "deploy:commands": "node src/deploy-commands.js",
+    "check": "node --check src/bot.js && node --check src/commands.js && node --check src/config.js && node --check src/date-utils.js && node --check src/deploy-commands.js && node --check src/messages.js && node --check src/storage.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.4.7"
+  }
+}
